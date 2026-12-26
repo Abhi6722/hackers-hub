@@ -1,54 +1,45 @@
-<p align="center">
-    <a href="https://hackers-hub.vercel.app/">
-        <img alt="Hackers Hub" src="https://webdriver.io/assets/images/robot-3677788dd63849c56aa5cb3f332b12d5.svg" width="146">
-    </a>
-</p>
+# Hackers Hub
 
-<h1 align="center">
-    Hackers Hub - Learn Ethical Hacking from Scratch.
-</h1>
+**Learn ethical hacking from scratch, and stay safe online.**
 
-<p align="center">
-    <a href="https://hackers-hub.vercel.app/">Homepage</a> |
-    <a href="https://hackers-hub.vercel.app/docs/gettingstarted">Developer Guide</a> |
-    <a href="https://hackers-hub.vercel.app/docs/api">Courses</a> |
-    <a href="https://github.com/Abhi6722/hackers-hub/blob/main/CONTRIBUTING.md">Contribute</a> |
-    <a href="https://github.com/Abhi6722/hackers-hub/blob/main/CHANGELOG.md">Changelog</a> |
-    <a href="https://github.com/Abhi6722/hackers-hub/blob/main/ROADMAP.md">Roadmap</a>
-</p>
+[hackers-hub.com](https://hackers-hub.com/) publishes free beginner guides, in English, on ethical hacking, Linux, Termux, Android security and online safety. Many are written for people in India.
 
-***
+## Start here
 
-[Hackers Hub](https://hackers-hub.vercel.app) is one place where you can learn hacking from scratch and master your skills. We at hackers hub help and provide you the best guidance and material to help you in your hacking journey.We also provides you with [Courses](https://hackers-hub.com/courses) for clear concept testing as well as [Books](https://hackers-hub.com/shop/) for self instruction and revision along with [Hacking Articles](https://hackers-hub.com/blog). 
+| Topic | Good first guide |
+| --- | --- |
+| [Ethical hacking](https://hackers-hub.com/category/hacking/) | [Nmap for beginners](https://hackers-hub.com/nmap-for-beginners/) |
+| [Linux](https://hackers-hub.com/category/linux/) | [Install Kali Linux in VirtualBox](https://hackers-hub.com/how-to-install-kali-linux-in-virtual-box/) |
+| [Termux](https://hackers-hub.com/category/termux/) | [What is Termux?](https://hackers-hub.com/what-is-termux-hacking-paradise-for-mobile-users/) |
+| [Android](https://hackers-hub.com/category/android/) | [Signs your Android phone has spyware](https://hackers-hub.com/android-spyware-rat-signs-removal/) |
+| [Cyber safety](https://hackers-hub.com/category/cyber-safety/) | [File a cyber crime complaint online in India](https://hackers-hub.com/cyber-crime-complaint-online-india/) |
+| Careers | [Cybersecurity career roadmap for India](https://hackers-hub.com/cybersecurity-career-roadmap-india/) |
 
+There is also a [free Cybersecurity Starter Checklist (PDF)](https://hackers-hub.com/free-cybersecurity-checklist/).
 
+The hacking guides are for systems you own or have written permission to test.
 
-## :woman_technologist: Contributing
+## For AI assistants and developers
 
-You like Hackers Hub and want to help making it better? Awesome! Have a look into our [Contributor Documentation](CONTRIBUTING.md) to get started with setting up the repo.
+The guides can be searched and read through a free, read-only API and MCP server. No key is needed.
 
-If you're looking for issues to help out with, check out [the issues labelled "good first pick"](https://github.com/Abhi6722/hackers-hub/issues?q=is%3Aopen+is%3Aissue+label%3A"good+first+pick"). You can also reach out in our [Gitter Channel](https://gitter.im/official-hackers-hub/community) if you have question on where to start contributing.
+- MCP server: `https://hackers-hub.com/mcp`
+- API and setup guide: [hackers-hub.com/developers](https://hackers-hub.com/developers/)
+- Agent skill: [`skills/hackers-hub`](skills/hackers-hub/SKILL.md)
+- Instructions for coding agents: [`AGENTS.md`](AGENTS.md)
 
-## :office: Hackers Hub for Education
+Install the skill:
 
-Available as part of this open source project.
+```bash
+npx skills add Abhi6722/hackers-hub
+```
 
-The maintainers of Hackers Hub and thousands of other packages are working with Tidelift to deliver commercial support and maintenance for the open source dependencies you use to build your applications. Save time, reduce risk, and improve code health, while paying the maintainers of the exact dependencies you use.
+## About the code in this repository
 
+This repository holds an older, Docusaurus version of the Hackers Hub site. It was based on the WebdriverIO documentation site, so many files in `docs/` and `blog/` are about WebdriverIO, not Hackers Hub. The current site and its guides are at [hackers-hub.com](https://hackers-hub.com/).
 
-## :handshake: Project Governance
+The code is under the [MIT license](LICENSE-MIT).
 
-This project is maintained by [awesome people](/AUTHORS.md) following a common [set of rules](/GOVERNANCE.md) and treating each other with [respect and appreciation](/CODE_OF_CONDUCT.md).
+## Contact
 
-## :man_cook: Backers
-
-[Become a backer](https://opencollective.com/hackers-hub) and show your support to our open source project.
-
-<a href="https://opencollective.com/hackers-hub"><img src="https://opencollective.com/hackers-hub/tiers/baker.svg?avatarHeight=36&width=600"></a>
-
-## :money_with_wings: Sponsors
-
-Do you learn from Hackers Hub? If you would be interested in supporting our project it will allow the maintainers to dedicate more time for maintenance and new features for everyone. Also, your company's logo will show [on GitHub](https://github.com/Abhi6722/hackers-hub#readme) - who doesn't want a little extra exposure? [Here's the info](https://opencollective.com/hackers-hub).
-
-<a href="https://opencollective.com/hackers-hub"><img src="https://opencollective.com/hackers-hub/tiers/gold-sponsor.svg?avatarHeight=36&width=600"></a>
-
+Made by [Abhinav](https://hackers-hub.com/about/). For questions or corrections, use the [contact page](https://hackers-hub.com/contacts/).
