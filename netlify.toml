@@ -1,0 +1,9 @@
+[build]
+  command = "echo 'Redirect only, nothing to build'"
+  publish = "static"
+
+[[redirects]]
+  from = "/*"
+  to = "https://hackers-hub.com/"
+  status = 301
+  force = true
