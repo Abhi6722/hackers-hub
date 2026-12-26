@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "echo 'Redirect only, nothing to build'",
+  "outputDirectory": "static",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://hackers-hub.com/",
+      "permanent": true
+    }
+  ]
+}
